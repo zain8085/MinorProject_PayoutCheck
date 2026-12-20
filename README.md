@@ -7,6 +7,11 @@ A Python and Streamlit prototype that compares a kitchen's POS orders with the p
 Minor Project, MCA, Amity University Online. All data in this repository is synthetic.
 
 ---
+## Screenshots
+
+![Dashboard](images/dashboard.png)
+
+![Results chart](images/results_chart.png)
 
 ## What it checks
 
