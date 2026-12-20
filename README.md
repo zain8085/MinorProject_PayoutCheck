@@ -66,8 +66,6 @@ python make_chart.py           # saves chart_results.png
 
 ## Limitations
 
-## Limitations
-
 - This is a prototype built for a minor project, not a production system.
 - The data is synthetic, and the generator was written for this study.
 - The commission rate, fees and GST values are assumptions and must match the platform contract.
