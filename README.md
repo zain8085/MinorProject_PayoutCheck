@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MinorProject_PayoutCheck
 Python/Streamlit prototype for automated aggregator payout reconciliation and margin leakage detection in cloud kitchens, using rule-based audits and traceable dispute exports (Amity MCA Minor Project).
 =======
@@ -36,4 +35,3 @@ In the dashboard, download the sample POS and settlement CSVs, then upload them,
 
 ## Note
 Synthetic data only. Test on real anonymised payout statements with the owner's permission before relying on it.
->>>>>>> d5707aa (Initial commit: MinorProject_PayoutCheck prototype)
